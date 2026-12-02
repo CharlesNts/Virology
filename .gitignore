@@ -1,0 +1,14 @@
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.pem
+*.key
+*.pcap
+*.pcapng
+__pycache__/
+*.pyc
+.DS_Store
+virology-project.pdf
